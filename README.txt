@@ -13,5 +13,7 @@ Public site: https://forma-studio-theta-six.vercel.app/
 
 Portfolio cases ÉLAN BEAUTY, BELLAGIO and DRIVEPOINT are demonstration concepts, not real clients.
 No email address or fake lead form is presented as operational.
-Pages include mobile responsive CSS.
-This is a prepared source release; deployment to Vercel is a separate step.
+Pages include mobile responsive CSS and visible navigation on narrow screens.
+Production deployment: https://forma-studio-theta-six.vercel.app/
+The current production deployment is READY. The source files are stored in this GitHub repository.
+No email address or live lead form is configured; contact currently routes through Telegram.
